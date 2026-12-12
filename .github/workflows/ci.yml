@@ -391,6 +391,7 @@ jobs:
             extensions/_template/tests \
             backend/tests/api/test_batch_image_path_safety.py \
             backend/tests/api/test_cast_library_import_lora.py \
+            backend/tests/api/test_cast_planned_samples.py \
             backend/tests/services/test_cast_lora_selection.py \
             backend/tests/test_search_code_budget_and_globs.py \
             backend/tests/test_search_codebase_scope.py \
@@ -411,6 +412,7 @@ jobs:
             backend/tests/services/test_idle_services.py \
             backend/tests/services/test_music3_length_limit.py \
             backend/tests/services/test_song_display_names.py \
+            backend/tests/services/test_zimage_comfyui_admission_price.py \
             backend/tests/test_mcp_generate_speech_voices.py \
             backend/tests/test_audit_batch2_security.py \
             backend/tests/utils/test_media_inputs.py \
@@ -433,6 +435,7 @@ jobs:
             backend/tests/test_audio_foundry_rocm_builds.py \
             backend/tests/test_install_pytorch_rocm.py \
             backend/tests/test_docker_miopen_find_db.py \
+            backend/tests/test_docker_pythonpath.py \
             backend/tests/services/test_flux3_klein.py \
             backend/tests/test_social_outreach/test_reject_stops_post.py \
             backend/tests/test_social_outreach/test_posters_ask_before_submit.py \
@@ -523,7 +526,8 @@ jobs:
             plugins/discord/tests/test_security.py \
             plugins/gpu_embedding/tests/test_client.py \
             plugins/gpu_embedding/tests/test_service.py \
-            plugins/lora_trainer/tests/test_real_trainer_protocol.py
+            plugins/lora_trainer/tests/test_real_trainer_protocol.py \
+            plugins/lora_trainer/tests/test_trainer_alloc_conf.py
 
   # Each plugin's tests run in their own pytest process. Most sidecars import
   # their own top-level `service` package (start scripts run them with
